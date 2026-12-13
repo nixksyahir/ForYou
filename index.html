@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Untuk sayang</title>
+<title>Untuk Nik Anis</title>
 <meta name="claude:search" content="Halaman hadiah animasi ASCII: bunga yang kembang dan love yang berdenyut, dengan ucapan pendek. Tekan skrin untuk bertukar antara bunga dan love.">
 <style>
 :root{color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
@@ -16,7 +16,7 @@ p{margin:0 16px 24px;opacity:.75}
 </head>
 <body>
 <canvas id="c" aria-label="Animasi bunga dan love"></canvas>
-<h1 id="t">Untuk awak, sayang</h1>
+<h1 id="t">For Nik Anis sayang</h1>
 <p id="s">Tekan skrin</p>
 <script>
 const c=document.getElementById('c'),g=c.getContext('2d');
@@ -73,8 +73,8 @@ function draw(now){
 
 document.body.addEventListener('click',()=>{
   scene=1-scene;start=performance.now();
-  document.getElementById('t').textContent=scene?'Saya sayang awak':'Untuk awak, sayang';
-  document.getElementById('s').textContent=scene?'Tekan lagi untuk bunga':'Tekan skrin';
+  document.getElementById('t').textContent=scene?'Love You Sayang':'For Nik Anis My Love';
+  document.getElementById('s').textContent=scene?'From Syahir':'Tap ii skrin';
 });
 requestAnimationFrame(draw);
 </script>
